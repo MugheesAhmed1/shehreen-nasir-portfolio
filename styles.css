@@ -1594,3 +1594,8 @@ h2.section-title{ line-height:1.1; }
   .hero-copy h1{ min-height:0; margin-bottom:14px; font-size:clamp(1.7rem,8.2vw,2.1rem); }
   .pnote b{ font-size:1.2rem; }
 }
+
+.logo-tile.tall{ padding:8px; }
+.logo-tile.tall img{ max-height:112px; }
+#tools .logo-tile.tall img{ max-height:94px; }
+.case-visit.second{ margin-top:12px; }
